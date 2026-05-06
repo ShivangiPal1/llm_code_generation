@@ -1,0 +1,20 @@
+[
+    {
+        "Model": "openai/gpt-3.5-turbo",
+        "BLEU": 0.08859340502140639,
+        "Accuracy": 0.3333333333333333,
+        "F1 Score": 0.5
+    },
+    {
+        "Model": "anthropic/claude-3-haiku",
+        "BLEU": 0.11208758151943939,
+        "Accuracy": 1.0,
+        "F1 Score": 1.0
+    },
+    {
+        "Model": "google/gemini-pro",
+        "BLEU": 0.0,
+        "Accuracy": 0.0,
+        "F1 Score": 0.0
+    }
+]

@@ -1,0 +1,39 @@
+model,task_id,generated_code,bleu_score,is_correct
+openai/gpt-3.5-turbo,HumanEval/0,"numbers.sort()
+    for i in range(len(numbers) - 1):
+        if abs(numbers[i] - numbers[i + 1]) < threshold:
+            return True
+    return False",0.2202453083153171,0
+openai/gpt-3.5-turbo,HumanEval/1,"import re
+    return re.findall(r'\([^()]*\)', paren_string.replace(' ', ''))",0.012876598378126968,0
+openai/gpt-3.5-turbo,HumanEval/2,"def truncate_number(number: float) -> float:
+    return number - int(number)",0.03265830837077511,1
+anthropic/claude-3-haiku,HumanEval/0,"def has_close_elements(numbers: List[float], threshold: float) -> bool:
+    for i in range(len(numbers)):
+        for j in range(i+1, len(numbers)):
+            if abs(numbers[i] - numbers[j]) < threshold:
+                return True
+    return False",0.18165952922184894,1
+anthropic/claude-3-haiku,HumanEval/1,"def separate_paren_groups(paren_string: str) -> List[str]:
+    result = []
+    stack = []
+    current = """"
+    for char in paren_string:
+        if char == ""("":
+            stack.append(char)
+            current += char
+        elif char == "")"":
+            stack.pop()
+            current += char
+            if not stack:
+                result.append(current)
+                current = """"
+    return result",0.12194490696569414,1
+anthropic/claude-3-haiku,HumanEval/2,"def truncate_number(number: float) -> float:
+    return number - int(number)",0.03265830837077511,1
+google/gemini-pro,HumanEval/0,"    pass
+",0.0,0
+google/gemini-pro,HumanEval/1,"    pass
+",0.0,0
+google/gemini-pro,HumanEval/2,"    pass
+",0.0,0

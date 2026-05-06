@@ -1,0 +1,23 @@
+[
+    {
+        "model": "google/gemma-3-1b-it:free",
+        "task_id": "HumanEval/0",
+        "generated_code": "    pass\n",
+        "bleu_score": 0,
+        "is_correct": 0
+    },
+    {
+        "model": "meta-llama/llama-4-scout:free",
+        "task_id": "HumanEval/0",
+        "generated_code": "    pass\n",
+        "bleu_score": 0,
+        "is_correct": 0
+    },
+    {
+        "model": "qwen/qwen3-8b:free",
+        "task_id": "HumanEval/0",
+        "generated_code": "    pass\n",
+        "bleu_score": 0,
+        "is_correct": 0
+    }
+]

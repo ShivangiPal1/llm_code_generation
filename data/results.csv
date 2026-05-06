@@ -1,0 +1,4 @@
+Model,BLEU,Accuracy,F1 Score
+openai/gpt-3.5-turbo,0.08859340502140639,0.3333333333333333,0.5
+anthropic/claude-3-haiku,0.11208758151943939,1.0,1.0
+google/gemini-pro,0.0,0.0,0.0
